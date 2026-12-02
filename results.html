@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Screening Results</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <div class="logo">
+        <svg width="30" height="30" viewBox="0 0 32 32" fill="none">
+          <rect width="32" height="32" rx="8" fill="#4F46E5"/>
+          <path d="M8 10h16M8 16h10M8 22h12" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+          <circle cx="24" cy="22" r="4" fill="#10B981" stroke="white" stroke-width="1.5"/>
+          <path d="M22 22l1.5 1.5L26 20.5" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>ResumeScreen AI</span>
+      </div>
+      <nav class="nav">
+        <a href="index.html" class="nav-btn">New Request</a>
+        <a href="history.html" class="nav-btn">History</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main" id="resultsMain">
+    <!-- Injected by results.js -->
+    <div class="loading-center">
+      <div class="spinner-lg"></div>
+      <p>Loading results...</p>
+    </div>
+  </main>
+
+  <!-- Detail Modal -->
+  <div id="modal" class="modal-overlay hidden">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="modalTitle">Candidate Details</h3>
+        <button class="modal-close" onclick="closeModal()">✕</button>
+      </div>
+      <div id="modalBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="results.js"></script>
+</body>
+</html>
